@@ -1,36 +1,35 @@
 ---
 document_id: encontro-dagua-hub
-version: 2.1
+version: 3.0
 status: atual
-last_updated: 2026-08-22
+last_updated: 2026-11-29
 owner: Lídia Moura
 audience: publico, lead, cliente, parceiro
 visibility: publico
 confidentiality: publico
 ---
-# Encontro d’Água Hub
+# Encontro d'água - hub digital
 
-O Encontro d’Água Hub é uma holding e ecossistema digital AI-Native fundada por Lídia Moura. Cria soluções tecnológicas acessíveis e sustentáveis para problemas reais, combinando dados, IA, automação, presença digital, CRM, cloud e desenvolvimento assistido.
+O **Encontro d'água - hub digital** é um laboratório digital AI-Native fundado por **Lídia (Lídi) Moura** em Manaus (AM). Projetamos, testamos e padronizamos soluções tecnológicas simples, acessíveis e sustentáveis para problemas reais, validando primeiro em nossos próprios projetos e depois adaptando, sob demanda, a pequenos negócios, comunidades, ONGs e parcerias.
 
-## Pitch
+## Pitch Oficial
 
-> Tecnologia acessível e sustentável.
+> Reflorestando o digital tornando a tecnologia acessível e sustentável.
 
-## Frentes
+## Frentes e Os 4 Módulos do Laboratório Digital
 
-- IA, agentes e RAG.
-- Dados, Data Science e dashboards.
-- Automação e chatbots.
-- Mini-sites, vitrines digitais e QR codes dinâmicos.
-- CRM e qualificação de leads.
-- Integração com OCI.
-- Soluções sob medida.
-- Projetos com inclusão, sustentabilidade e impacto social.
+- **Módulo A — brand d'água & Presença Digital:** Sistema de identidade visual, semiótica, Card Visual de Paleta de Cores (Hexadecimal `#RRGGBB`), BrandKit como Prompt Mestre reutilizável, Pack de Figurinhas (Stickers) para WhatsApp, artes estratégicas (Google Pics / Canva), mini-trailers audiovisuais (Google Vids), Landing Pages e Cartões Digitais com QR Code Dinâmico (**Link d'Água** — `https://link.encontrodagua.com`).
+- **Módulo B — Processos, Rotina & CRM:** Organização operacional TDAH-friendly no **ClickUp**, funis comerciais no **Kommo CRM** e automações custo zero com **Google Apps Script**, **Google Forms/Sheets/Drive** e **n8n**.
+- **Módulo C — Dados Simples, Gestão & BI:** Modelagem de dados, Planilhas Mestras de Governança, pesquisas de satisfação, **WebApps operacionais em Streamlit** (para registro diário de vendas e relatórios mensais em 1 clique) e dashboards estratégicos em **Power BI**.
+- **Módulo D — IA Aplicada & Agentes RAG:** Estruturação de documentos **Fonte de Verdade Oficial (RAG)** sanitizados (modelo *Amazô.guia G10*) e agentes conversacionais / chatbots trilíngues (PT / EN / ES).
+- **Compromisso Socioambiental & ODS da ONU:** Atuação alinhada aos **17 Objetivos de Desenvolvimento Sustentável (ODS da ONU)**, com política afirmativa de impacto social na Amazônia.
 
-## Hub OS
+## Hub OS (`hub-os-guIA` & `hub-os-nexus`)
 
-O Hub OS é o ecossistema operacional e projeto de portfólio do Hub. Apoia briefing, documentação, prototipação, desenvolvimento, QA, onboarding e showcase. Não é sinônimo da Amazô, do Link d’Água ou do CRM.
+O **Hub OS** é o sistema operacional e orquestrador do **Encontro d'água - hub digital**. Conecta formulários norteadores (Google Forms), Planilha Mestra de Governança Viva (Google Sheets), geração automática de pastas e documentos no Google Drive, diagnóstico consultivo via IA (Gemini / Groq) e gestão de tarefas via API REST no ClickUp.
 
-## Site
+## Canais e Links Oficiais
 
-https://hub.encontrodagua.com/
+- **Link d'Água (Vitrine em Produção):** https://link.encontrodagua.com/
+- **GitHub da Organização:** https://github.com/encontro-dagua-hub
+- **Agenda Oficial de Diagnóstico:** https://calendar.app.google/xU6noRc9TU2J7TEL8
