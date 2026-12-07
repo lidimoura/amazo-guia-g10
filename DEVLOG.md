@@ -202,5 +202,20 @@ A sidebar foi redesenhada para focar no projeto e não duplicar o papel da Amaz�
   - **Encontro d'Água Hub:** Consultoria/Diagnóstico Inicial (`R$ 180`), Agente de IA 24/7 (`a partir de R$ 80/mês + implementação` via GPTMaker + Kommo), Licenças Oficiais Kommo CRM em Dólar (`US$ 15` Base, `US$ 25` Avançado, `US$ 45` Empresarial por usuário/mês), Nova Prova d'Água (Teste Grátis Guiado Kommo 14 dias) e Estruturação de Base de Conhecimento do zero como Analista de Dados.
 - **`04-canais-e-roteamento.md` & `src/prompts.py`:** Incluída a Agenda Oficial do Google Calendar (`https://calendar.app.google/qztptMcM3QYkeo539`) e o WhatsApp Business (`5541992557600`) com identificação de origem.
 
+---
+
+## Registro 007 — Currículo-Base como Fonte Única de Verdade (SSOT) & Alinhamento v2.3
+
+**Data:** 07 de dezembro de 2026  
+**Status:** Alterações locais preparadas para revisão antes de commit/push.
+
+### 1. Currículo-Base Oficial (SSOT)
+- Criado `data/sources/public/12-curriculo-base-lidi-moura.md` (versão pública sanitizada, sem telefone pessoal ou endereço residencial) e `docs/curriculo-lidi-moura.html` (versão visual pronta para impressão/PDF).
+- Adicionado `"12-curriculo-base-lidi-moura.md"` em `LAYER_2_DOCS` no `src/config.py` para disponibilização na camada complementar do RAG da Amazô.guia.
+
+### 2. Atualização da Fonte de Verdade (`v2.3`)
+- **`00-README-e-ordem.md`:** Versão atualizada para `2.3` (`07/12/2026`) com registro do documento `12-curriculo-base-lidi-moura.md` na Camada 2.
+- **`01-perfil-lidi-moura.md` & `09-formacao-ferramentas.md`:** Atualizados para `v2.3` com conclusão dos ciclos ONE G9, G10 (2º lugar Hackathon — MentorIA Tech) e G11 (Taranis Black), atuação como Consultora Freelancer + Lab Digital (Encontro d'Água Hub) + ClickUp, e inclusão das formações em andamento (*Programa Negócios em dIA*, *Databricks*, *SQL — Oracle Dev* e *Programa Aprenda Mais*).
+
 
 

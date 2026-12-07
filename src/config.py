@@ -49,4 +49,5 @@ LAYER_2_DOCS = [
     "08-faq-publico.md",
     "09-formacao-ferramentas.md",
     "10-projetos-portfolio.md",
+    "12-curriculo-base-lidi-moura.md",
 ]

@@ -1,6 +1,6 @@
 # Fonte de Verdade — Amazô Guia G10
 
-Versão: 2.2 | Data: 26/10/2026 | Responsável: Lídia Moura
+Versão: 2.3 | Data: 07/12/2026 | Responsável: Lídia Moura
 
 ## Objetivo
 
@@ -24,6 +24,7 @@ Base documental curta, versionada e segura para o RAG da Amazô Guia G10 e para 
 9. `08-faq-publico.md`
 10. `09-formacao-ferramentas.md`
 11. `10-projetos-portfolio.md`
+12. `12-curriculo-base-lidi-moura.md` (Currículo-Base Oficial — Fonte Única de Verdade)
 
 Comece a ingestão pela Camada 1. Adicione a Camada 2 depois de validar recuperação, citações, recusa e roteamento.
 
