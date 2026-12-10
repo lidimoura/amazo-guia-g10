@@ -217,5 +217,14 @@ A sidebar foi redesenhada para focar no projeto e não duplicar o papel da Amaz�
 - **`00-README-e-ordem.md`:** Versão atualizada para `2.3` (`07/12/2026`) com registro do documento `12-curriculo-base-lidi-moura.md` na Camada 2.
 - **`01-perfil-lidi-moura.md` & `09-formacao-ferramentas.md`:** Atualizados para `v2.3` com conclusão dos ciclos ONE G9, G10 (2º lugar Hackathon — MentorIA Tech) e G11 (Taranis Black), atuação como Consultora Freelancer + Lab Digital (Encontro d'Água Hub) + ClickUp, e inclusão das formações em andamento (*Programa Negócios em dIA*, *Databricks*, *SQL — Oracle Dev* e *Programa Aprenda Mais*).
 
+---
+
+## Registro 008 — Alinhamento v2.3/v3.1 com Amazô G3 (Telegram), Grafia brand d'água & Agenda Unificada
+
+**Data:** 10 de dezembro de 2026  
+**Status:** Publicado em `origin/main`.
+
+- **`02-encontro-dagua-hub.md` (`v3.1`) & `04-canais-e-roteamento.md` (`v2.3`):** Aplicada a grafia oficial (`Encontro d'água hub`, `gotas d'água`, `link d'água`, `hub`), unificado o link da Agenda Oficial (`https://calendar.app.google/xU6noRc9TU2J7TEL8`), registrada a **Amazô pública G3** ativa hoje no Telegram (`https://t.me/Amazoagent_bot`, n8n OCI em `https://n8n.encontrodagua.com` + Supabase CRAG, em breve no WhatsApp) — estritamente separada da **Mazô** (privada) — e incluído o link do novo Showcase G3 (`https://lidimoura.github.io/amazo-hub-showcase/`).
+
 
 
