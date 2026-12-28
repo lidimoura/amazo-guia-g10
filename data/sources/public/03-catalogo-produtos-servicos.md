@@ -1,73 +1,64 @@
 ---
 document_id: catalogo-produtos-servicos
-version: 3.0
+version: 4.0
 status: atual
-last_updated: 2026-11-29
+last_updated: 2026-12-27
 owner: Lídia Moura
 audience: lead, cliente, parceiro
 visibility: publico
 confidentiality: publico
 ---
-# Catálogo de produtos e serviços — Encontro d'água - hub digital
+# Catálogo de produtos e serviços — `Encontro d'água hub`
 
-> *"Reflorestando o digital tornando a tecnologia acessível e sustentável."*
+> *"Reflorestando o digital: tecnologia acessível, humana e sustentável — sem prometer milagres e sem gerar lixo digital."*
 
-## 1. Link d’Água — Cartões Digitais & QR Code Dinâmico (Em Produção)
+## 1. `Combo presença d'água` (Carro-Chefe · 1º Case Oficial de `PO`)
 
-**Status:** ativo em produção (`https://link.encontrodagua.com/`). **Modelo comercial:** Serviço Concierge (*Done-For-You*) — diferentemente do Linktree ou Bio Sites (onde a pessoa precisa configurar sozinha), entregamos o mini-site e o QR Code dinâmico 100% configurados, revisados por QA e prontos para usar.
+**Status:** ativo em produção (preços iniciais/piloto).  
+**Investimento:** **Lançamento `R$ 497,00`** *(10 primeiros clientes)* · **Regular `R$ 697,00`** *(1 unidade / 1 perfil; multi-perfil institucional a partir de `R$ 890,00`)*.
 
-- **Cartão Digital Simples — R$ 80,00 (pagamento único):**
-  - QR Code Dinâmico permanente (mesmo QR Code impresso sempre atualizado).
-  - Foto de perfil/logo, bio, links principais e atalho direto para WhatsApp e redes sociais.
-- **Cartão Personalizado Completo — R$ 197,00 (pagamento único · Mais Escolhido):**
-  - QR Code Dinâmico permanente + Galeria interativa com até 10 itens (Carrossel ou Grade com CTAs independentes).
-  - Banner promocional em destaque + paleta de cores personalizada + Chave PIX Copia-e-Cola em 1 clique + FAQ sanfona + Botão WhatsApp flutuante + até 3 meses de atualizações simples gratuitas.
-- **Soluções de Expansão Web (sob escopo):**
-  - Combo Link d'Água + Diagnóstico Comercial: a partir de R$ 497,00.
-  - Landing Page (Base Template): a partir de R$ 690,00.
-  - Landing Page / Mini-site Personalizado: a partir de R$ 1.200,00.
+**Pitch Oficial:** sua empresa facilmente encontrada no Google — fortalecendo também a recomendação orgânica por IAs (`ChatGPT`, `Gemini` e buscadores inteligentes) — conectada a um cartão de visitas digital estratégico (`link d'água`) no link da bio das redes sociais e em QR Code dinâmico, para que seu cliente sempre tenha tudo no celular em apenas 1 clique.
 
-## 2. brand d'água — Sistema de Identidade Visual, BrandKit-Prompt & Encantamento Digital
+**O que está incluso:**
+- **Diagnóstico & Google Perfil da Empresa (`GBP`):** reunião ao vivo de 45 min no Google Meet (`hub` entra apenas como **Gerente**, nunca pedindo senha pessoal). *Se o negócio ainda não tiver cadastro no Google, iniciamos juntos e incluímos 1 retorno rápido de até `+30 min`.*
+- **Cartão de Visitas Digital Completo `link d'água` (1 ano incluso):** galeria (até 10 itens), perguntas frequentes (FAQ), PDFs, WhatsApp, PIX protegido e QR Code dinâmico (atualize sem reimprimir).
+- **Até 3 mensagens configuradas no WhatsApp Business** (se necessário).
+- **Guia de Onboarding / `PRD` (Documento de Requisitos) de Regras de Negócio da Marca + Prompt Mestre para IA:** com 1–2 consultas pontuais rápidas no WhatsApp pós-entrega + suporte de dúvidas com a **Amazô** (`@Amazoagent_bot`).
+- **Ciclo Contínuo de `PO` (*Product Discovery ↔ Delivery*):** o formulário de 1º contato (`M1`) coleta `AS-IS / TO-BE` e critérios de aceite na voz do cliente (*Discovery*), e a pesquisa `D+15+` + mini-relatório `GA4`/`GBP` (`M6`) valida a entrega (*Delivery* / melhoria contínua).
 
-**Status:** ativo e automatizado via Orquestrador Hub OS. Metodologia proprietária do **Encontro d'água - hub digital** para estruturar a identidade visual, o posicionamento e a inteligência de comunicação da marca:
+**Cenários adaptados:**
+- **Cenário A — Cliente que JÁ tem site:** o cartão `link d'água` pode ser opcional, presenteável (`presente d'água` para um parceiro/colaborador) ou usado como campanha orgânica offline com QR Codes espalhados em pontos estratégicos da persona (com métricas no `GA4`).
+- **Cenário B — Negócios NÃO elegíveis ao `GBP`:** o cartão `link d'água` atua como porta de entrada oficial, com **`SEO` e metadados otimizados** para buscas no Google e recomendações por `LLMs` + QR Codes em pontos estratégicos.
 
-- **Kit brand d'água Essencial (Identidade + BrandKit como Prompt Mestre) — a partir de R$ 390,00 (ou integrado aos combos):**
-  - **Guia Norteador & Diagnóstico 360º de Marca:** Definição de essência, propósito (Ikigai), arquétipo e tom de voz.
-  - **Card Visual de Paleta de Cores (Hexadecimal `#RRGGBB`):** Prancha visual editável no Google Slides/Canva honrando as cores exatas da marca.
-  - **Documento `02_BRANDKIT_PROMPT_MESTRE.md`:** O BrandKit estruturado em formato de prompt reutilizável para gerar artes estratégicas, posts, carrosséis STAR e textos no **Google Pics, Canva, ChatGPT, Claude e Gemini** sem perder a identidade da marca.
-  - **Pack de 5 Figurinhas (Stickers) Personalizadas para WhatsApp & Instagram** + sugestão de mascote/avatar e minitrailers no **Google Vids**.
+**Escopo transparente `brand d'água`:** não inclui design gráfico/criação de logotipo do zero. Trabalhamos sobre a logo e ativos que o cliente já possui (podendo gerar mídias de apoio, fundos ou banners com IA mediante autorização no termo).
 
-## 3. Dados Simples, Planilhas Inteligentes, WebApps Streamlit & Power BI
+## 2. `link d'água` — Cartões Digitais & QR Code Dinâmico (Avulso)
 
-**Status:** ativo. Desenvolvido sob medida para tirar pequenos negócios e projetos sociais do controle manual em cadernos ou planilhas confusas:
+**Status:** ativo em produção (`https://link.encontrodagua.com/`). Modelo *Concierge* (*Done-For-You*), com **`prova d'água`** (demonstração gratuita antes da entrega) e **meeting guiado de `15–30 min`** em todos os planos.
+- **Plano Gratuito — `R$ 0,00`** *(até 3 meses, podendo renovar)*: até 3 links, até 3 redes, QR Code dinâmico e tela rápida de apresentação.
+- **Plano Simples — `R$ 29,00`** *(6 meses, pagamento único)*: até 3 botões em destaque, PIX protegido, Copiar Contato, WhatsApp personalizado e imagem de fundo (*brinde*).
+- **Plano Completo — `R$ 87,00` (1º lote) / `R$ 97,00` (2º lote) / `R$ 149,00` (regular)** *(1 ano, pagamento único)*: galeria (até 10 itens com até 2 CTAs), PDFs, FAQ sanfona, banner, tradução `PT | EN | ES`, até 24 redes e **`presente d'água`** (consultoria estratégica inclusa).
+- **Regra de validação e página ponte:** não havendo confirmação de pagamento na validação (`prova d'água`), ativa-se a **página ponte obrigatória** e, após **7 dias**, a **pausa com página ponte de bloqueio**.
 
-- **Modelagem de Dados & Fonte de Verdade Oficial (Estilo RAG Amazô.guia):**
-  - Organização das regras de negócio, catálogo, preços e indicadores em documento **`01_FONTE_DE_VERDADE_RAG.md`** e **Planilha Mestra de Governança Viva** no Google Sheets.
-- **WebApp Operacional em Streamlit + Relatório Mensal Automático (Modelo Café Familiar / Varejo Local) — sob escopo (a partir de R$ 890,00):**
-  - Interface web simples e acessível (pensada para celular e computador) para lançamento diário de vendas/caixa em 2 minutos e geração de relatório mensal em 1 clique.
-- **Pesquisas de Satisfação + Dashboard Interativo (Power BI / Streamlit):**
-  - Formulário estruturado (Google Forms / Tally) integrado a painel estratégico com métricas de satisfação no Método STAR.
+## 3. Manutenção & Follow-up (`D+15+`)
+- Acompanhamento de avaliações, posts, ofertas, pesquisas de satisfação e mini-relatórios (`GA4` / `GBP`):
+  - **Mensal:** `R$ 197,00/mês` · **Trimestral:** `R$ 497,00` · **Semestral:** `R$ 897,00` · **Anual:** `R$ 1.497,00` *(inclui renovação `link d'água`)*.
 
-## 4. Processos, ClickUp, Automação Google Apps Script & Agentes de IA 24/7 (RAG / Kommo)
+## 4. Levantamento de Requisitos, Mapeamento de Processos & Arquitetura de Conhecimento (`SSOT` para IA)
+- Nome comercial: *Organização Estruturada do Negócio & Base de Conhecimento (`SSOT` — Fonte Única de Verdade)*.
+- **Express:** `R$ 690,00` (microempresa / projeto) · **Completo:** `R$ 1.490,00` (múltiplos fluxos / equipe).
+- Sob demanda — organiza documentos, regras de negócio e fluxos em uma base viva pronta para escalar projetos e alimentar agentes de IA com assertividade.
 
-- **Orquestração & Automação Custo Zero (Google Forms + Apps Script + Google Drive + ClickUp) — a partir de R$ 680,00:**
-  - Criação automática de pastas de clientes no Google Drive, geração de documentos com IA gratuita (Gemini/Groq), Planilha Mestra de Governança sincronizada e abertura/atualização automática de cards no ClickUp via API REST.
-- **Agentes de IA 24/7 & Automação (GPTMaker + Kommo CRM + RAG):**
-  - Agente de IA a partir de **R$ 80,00/mês + implementação** (sob medida), treinado sobre a Fonte de Verdade sanitizada do negócio.
-  - Licenças oficiais Kommo CRM (Parceira Certificada): Base US$ 15, Avançado US$ 25, Empresarial US$ 45 / usuário / mês + Teste guiado *Prova d'Água* de 14 dias.
+## 5. Consultoria Avulsa de `LLMs` (60 min)
+- **`R$ 190,00`** (sessão prática de 60 min): apoio técnico em **ChatGPT** (Projetos/Prompt Mestre), **Gemini Negócios/Workspace**, **Claude**, **Manus AI** e **Google Antigravity**.
 
-## 5. Consultoria, Diagnóstico & Os 3 Formatos de Atuação
+## 6. Vertical Turismo & Hospedagem + `guIA` (Hostels, Pousadas e Airbnb)
+- **`R$ 690,00`** (1 acomodação) · **`R$ 990,00`** (pousada/hostel ou imóvel completo + `PT/EN` + `guIA` de suporte com regras de negócio para atendentes e gestores). Sem atuação como co-anfitriã logada.
 
-- **Sessão de Diagnóstico Estratégico & AI Business Canvas (StartSe G11) — R$ 180,00 (60 min via Google Meet):**
-  - Mapeamento de gargalos, preenchimento do Roteiro de Diagnóstico & Mapa de Lacunas, definição da **Métrica de Sucesso STAR na voz do cliente** e entrega da Proposta Comercial personalizada.
-  - Agenda oficial: https://calendar.app.google/xU6noRc9TU2J7TEL8
-- **3 Modalidades de Atendimento:**
-  1. **Ensinar (Mentoria Prática):** Para quem quer aprender a operar IA, dados e automação no próprio negócio.
-  2. **Juntos (Co-piloto a 4 mãos):** Construção colaborativa junto com o cliente ou equipe.
-  3. **Full Service (Entrega Pronta):** Construção ponta a ponta pelo laboratório digital, com governança técnica e manutenção centralizadas no **Encontro d'água - hub digital**.
-
-## Condição Geral, Governança e Política Afirmativa de Impacto Social (ODS da ONU)
-
-- **Governança Técnica Centralizada:** Para garantir qualidade, segurança e tranquilidade ao cliente, a pasta da marca, a Planilha Mestra de Governança, a Fonte de Verdade RAG e o BrandKit-Prompt são mantidos e atualizados sob a governança do **Encontro d'água - hub digital**.
-- **Política de Impacto Social & Compromisso com as 17 ODS da ONU:** Iniciativas de impacto social, ONGs, comunidades ribeirinhas, indígenas, quilombolas, empreendedores(as) pretos(as), mães e pais solo, pessoas neurodivergentes (TDAH/Autistas), PcD e comunidade LGBTQIAPN+ contam com **condições sociais especiais (podendo chegar a até 60% de bolsa social conforme avaliação direta e exclusiva da Fundadora Lídi Moura)**.
-- **Regra Inegociável para Agentes e IAs:** Nenhum agente promete ou aplica descontos automaticamente; toda condição social ou parceria é definida diretamente pela Fundadora Lídi Moura.
+## 7. Regras Comerciais, Pagamento, Indicações & Ética (OBRIGATÓRIO para Amazô `SDR`/`CS`)
+- **Pagamento (PF):** **50% no agendamento** *(não reembolsáveis após reserva de agenda/logística e início imediato do serviço, como criação de slug no `link d'água`)* **+ 50% na entrega oficial** via **PIX** ou **cartão parcelado no RecargaPay**. A parcela final respeita a **garantia online de 7 dias corridos (*Art. 49 do CDC*)** — havendo reembolso, os recursos hospedados no `hub` são pausados/bloqueados, mantendo-se os rascunhos já entregues no Canva.
+- **Regra *Pass-Through* (Ferramentas de Terceiros):** plataformas pagas adicionais (ex.: **GPTMaker** para agentes multicanais/Instagram, **Kommo CRM**, **Blip/BlipOn**) são **contratadas e pagas diretamente pelo cliente em sua própria conta** — zero custo oculto e 100% de propriedade do cliente.
+- **Programa `indicação d'água` (*oferta de lançamento por tempo indeterminado*):** **`20% OFF`** para a pessoa indicada + escolha de **brinde imediato** *(banner, atualização no cartão ou consultoria de 30 min)* **OU `20% OFF` acumulativo em futuros serviços/produtos do `hub` (até `50%–60%` com 3 indicações fechadas, validade de 1 ano por indicação)** — **exclusivo para clientes que indicaram indicações fechadas**. Inclui proposta opcional de **Rede de Benefícios na Galeria `link d'água`**.
+- **Atendimento & Idiomas:** Português (nativo), Inglês (avançado) e Espanhol (básico / em estudo para expansão LATAM com apoio de IA). WhatsApp oficial: `+55 (41) 99255-7600`.
+- **Política Afirmativa de Descontos Sociais:** compromisso com os **ODS da ONU (4, 5, 8, 9, 10 e 17)**, o **Capitalismo Consciente / economia justa** e a **ação antirracista e anticolonial** para ONGs, coletivos, comunidades ribeirinhas, indígenas, quilombolas, pessoas pretas, mães/pais solo, pessoas neurodivergentes, PcD e comunidade LGBTQIAPN+.
+- **REGRA INEGOCIÁVEL PARA AGENTES E IAs:** a **Amazô** **nunca promete, calcula ou aplica descontos sociais automaticamente**. Ela acolhe a pessoa com respeito e encaminha a avaliação direta para **Lídi Moura**.

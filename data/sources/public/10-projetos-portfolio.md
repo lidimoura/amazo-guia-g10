@@ -1,24 +1,26 @@
 ---
 document_id: projetos-portfolio
-version: 3.0
+version: 4.0
 status: atual
-last_updated: 2026-11-29
+last_updated: 2026-12-27
 owner: Lídia Moura
 audience: publico, recrutador, cliente
 visibility: publico
 confidentiality: publico
 ---
-# Projetos, Pódios em Hackathons e Portfólio (Método STAR)
+# Projetos, Cases Aplicados, Pódios em Hackathons e Portfólio (`STAR`)
 
-- **Portfólio Oficial:** https://link.encontrodagua.com/r/portifolio-lidimoura
-- **Organização GitHub (Encontro d'água - hub digital):** https://github.com/encontro-dagua-hub
-- **Hackathon ONE G9 BR (Equipe Campeã — 1º Lugar | Líder Técnica):** https://github.com/No-Country-simulation/G9-BR-TEAM-12/ | Pitch: https://www.youtube.com/watch?v=j2j1GV7NOGM (Modelo preditivo em Python para energia solar, API REST e integração Oracle Cloud OCI).
-- **Hackathon ONE G10 (Equipe Vice-Campeã — 2º Lugar | Líder Técnica — Equipe 26):** Plataforma **Mentoria Tech** trilíngue (PT / EN / ES) de mentoria e empregabilidade com IA, vídeo pitch no Google Vids e cartão digital interativo no Link d'Água (convidada por ONG internacional para captação de investimento social).
-- **Challenge ONE G11 — Projeto "Taranis Black" (Entregue):** Diagnóstico estratégico de negócios combinando dados, IA aplicada, People Analytics e automação de processos.
-- **Orquestrador Hub OS & brand d'água (Em Produção):** https://github.com/encontro-dagua-hub/hub-os-guIA e https://github.com/encontro-dagua-hub/hub-os-nexus — Arquitetura serverless em Google Apps Script que conecta Formulários Norteadores (Google Forms), Planilha Mestra de Governança Viva (Google Sheets), criação automática de pastas, Card Visual de Paleta de Cores (Google Slides), BrandKit como Prompt Mestre, Fonte de Verdade RAG, Proposta Comercial em Markdown (Google Drive) e gestão de tarefas via API REST no ClickUp a custo R$ 0,00.
-- **Amazô.guia G10 (Em Produção):** https://github.com/lidimoura/amazo-guia-g10 — Agente conversacional SDR com arquitetura RAG, citações auditadas sobre documentos públicos sanitizados e fallback multi-LLM em Streamlit.
-- **Link d’Água (Em Produção):** https://link.encontrodagua.com/ | https://github.com/lidimoura/link-dagua — Plataforma de cartões digitais e QR Codes dinâmicos com Supabase (27 cartões ativos: 16 clientes/parceiros externos e 11 ativos internos/templates).
-- **Voluntariado Técnico — Comunidade Power BI Manaus:** Estruturação da pesquisa oficial de satisfação (Google Forms), produção de trailer audiovisual com IA (Google Vids) e implementação do cartão digital oficial com QR Code dinâmico no Link d'Água.
-- **Pesquisa de Satisfação & Dashboard Showcase:** https://github.com/lidimoura/pesquisa-satisfacao-showcase | App: https://pesquisa-satisfacao-showcase.streamlit.app/
-- **Alura Store Data Science:** https://github.com/lidimoura/challenge1-data-science-Alura-Store | App: https://alura-store-insights.streamlit.app/
-- **Consultoria para Negócios Locais (Em andamento):** Modelagem de dados e WebApp em Streamlit para controle diário de vendas e relatório mensal de café familiar (*Café Sophia*); diagnóstico 360º, plano de negócio e identidade *brand d'água* para varejo local (*anonimizado até conclusão*).
+- **Cartão-Portfólio Oficial (ativo):** https://link.encontrodagua.com/r/portifolio-lidimoura *(5 cases na galeria: Amazô IA + `gotas d'água`, Casa da Graça 5,0★, Agente BMD demo, Pesquisa + BI, Combo `presença d'água`)*
+- **Organização GitHub (`Encontro d'água hub`):** https://github.com/encontro-dagua-hub
+- **1º Case Oficial de `PO` — `Combo presença d'água` (em operação):** ciclo contínuo *Product Discovery* (formulário de 1º contato `M1` com `AS-IS / TO-BE` na voz do lead) ↔ *Product Delivery* (pesquisa `D+15+` + mini-relatório `GA4`/`GBP` com métrica `STAR` `M6`) retroalimentando o backlog do produto, integrado ao Doc Vivo no Canva, Apps Script, Drive e ClickUp.
+- **Case Hospitalidade — Casa da Graça (Airbnb, Manaus):** estruturação digital ponta a ponta (fotografia, anúncio, mensagens preventivas de check-in, guia turístico local e prompts de avaliação). **Resultado:** selo *Preferido dos Hóspedes* e nota **5,0/5,0 nas 6 categorias** (8 avaliações em 6 meses). Anúncio: https://www.airbnb.com.br/rooms/1703136467602003248 · Guia: https://www.airbnb.com.br/s/guidebooks?refinement_paths%5B%5D=%2Fguidebooks%2F7148362
+- **Case Saúde B2B — Clínica BMD Imagem (via startup parceira):** diagnóstico operacional de gargalos na recepção, mapeamento de documentação e fluxos/regras de negócio antes da automação, criação de assistente inicial no GPTMaker e entrega de showcase completo de *Onboarding* e Habilitação (registro demonstrativo): https://github.com/lidimoura/agente_bmd_showcase
+- **Amazô IA Oficial & `gotas d'água` (em produção):** https://lidimoura.github.io/amazo-hub-showcase/ · Telegram: https://t.me/Amazoagent_bot — agente pública de suporte técnico, `CS` e `SDR` com `RAG` e recursos gratuitos (`/transcrever`, `/resumir`, `/bullets`, `/prompt`).
+- **`link d'água` (em produção):** https://link.encontrodagua.com/ | https://github.com/lidimoura/link-dagua — SaaS de cartões digitais e QR Codes dinâmicos com Supabase (27+ cartões ativos, seletor trilíngue `PT | EN | ES`, página ponte/bloqueio e gestão de indicações no Painel Super Admin).
+- **Hackathon ONE G9 BR (Equipe Campeã — 1º Lugar | Líder de Equipe, Analista de Negócio & Dados):** https://github.com/No-Country-simulation/G9-BR-TEAM-12/ | Pitch: https://www.youtube.com/watch?v=j2j1GV7NOGM — **PowerPolis** (9,9/10 na Avaliação 360º, Top 100), colaboração na gestão ágil em quadros Kanban/Trello junto à Scrum Master.
+- **Hackathon ONE G10 (Equipe Vice-Campeã — 2º Lugar | Líder Técnica, OCI, QA & Docs — Equipe 26):** **MentorIA Tech** (9,2/10, `RAG`, `OCI`, 30 testes QA) — https://link.encontrodagua.com/r/mentoria-tech
+- **Challenge ONE G11 — Projeto "Taranis Black" (entregue):** diagnóstico estratégico combinando dados, IA aplicada, People Analytics e automação.
+- **Voluntariado Técnico — Comunidade Power BI Manaus:** pesquisa oficial de satisfação (Google Forms), trailer audiovisual com IA (Google Vids) e cartão digital no `link d'água`.
+- **Pesquisa de Satisfação & Dashboard Showcase:** https://pesquisa-satisfacao-showcase.streamlit.app/
+- **Alura Store Data Science:** https://alura-store-insights.streamlit.app/
+- **Consultoria Local (*Café Sophia*):** modelagem de dados e WebApp em Streamlit para controle diário e relatório PDF mensal.
